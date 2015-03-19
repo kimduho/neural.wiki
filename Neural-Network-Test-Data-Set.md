@@ -75,6 +75,20 @@
  * [home](http://archive.ics.uci.edu/ml/datasets/Student+Performance)
  * [data](http://archive.ics.uci.edu/ml/machine-learning-databases/00320/)
  * [description](http://archive.ics.uci.edu/ml/datasets/Student+Performance#)
+* EEG Full Data
+ * [home-1](https://archive.ics.uci.edu/ml/support/EEG+Database)
+ * [home-2](https://archive.ics.uci.edu/ml/datasets/EEG+Database)
+ * [data-1](https://archive.ics.uci.edu/ml/databases/eeg/eeg_full/)
+ * [data-2](http://archive.ics.uci.edu/ml/machine-learning-databases/eeg-mld/)
+ * [data-3](https://archive.ics.uci.edu/ml/databases/eeg/)
+* EEG Eye State Data
+ * [home](https://archive.ics.uci.edu/ml/datasets/EEG+Eye+State)
+ * [data](https://archive.ics.uci.edu/ml/machine-learning-databases/00264/)
+ * [description](https://archive.ics.uci.edu/ml/datasets/EEG+Eye+State#)
+* EEG: Planning Relax Data
+ * [home](https://archive.ics.uci.edu/ml/datasets/Planning+Relax)
+ * [data](https://archive.ics.uci.edu/ml/machine-learning-databases/00230/)
+ * [description](https://archive.ics.uci.edu/ml/datasets/Planning+Relax#)
 * sEMG for Basic Hand Movement Data
  * [home](http://archive.ics.uci.edu/ml/datasets/sEMG+for+Basic+Hand+movements)
  * [data](http://archive.ics.uci.edu/ml/machine-learning-databases/00313/)

@@ -1,1 +1,1 @@
-Welcome to the neural wiki!
+Welcome to the neural network wiki!

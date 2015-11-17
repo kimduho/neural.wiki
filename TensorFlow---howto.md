@@ -1,6 +1,6 @@
 # Beginnings
 * [project home](http://www.tensorflow.org/)
-* Installation without conflict
+* Installation without conflict (using Docker)
 ```sh
 $ sudo yum install -y docker;
 $ sudo systemctl start docker.service;
@@ -16,6 +16,10 @@ Trying to pull repository docker.io/library/centos ... 7: Pulling from library/c
 ...
 Removing intermediate container 8ff6e292d5c8
 Successfully built f8d37b5c2c1b
+$ sudo ls /var/lib/docker/containers/38fca4683cb4f755596501ea934969e7b5c45de2aad7aad337dde4a2c086bcc3/
+38fca4683cb4f755596501ea934969e7b5c45de2aad7aad337dde4a2c086bcc3-json.log  hostname     resolv.conf.hash
+config.json                                                                hosts        secrets                      
+hostconfig.json                                                            resolv.conf
 $ sudo docker images
 [sudo] password for kimduho: 
 REPOSITORY          TAG                 IMAGE ID            CREATED             VIRTUAL SIZE

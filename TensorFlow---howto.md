@@ -108,3 +108,18 @@ $ sudo docker ps -aq
 $ sudo docker start 66e9
 $ ssh kimduho@localhost -p 10022
 ```
+* Check TensorFlow installation path
+```sh
+$ pip show tensorflow
+---
+Metadata-Version: 2.0
+Name: tensorflow
+Version: 0.5.0
+Summary: TensorFlow helps the tensors flow
+Home-page: http://tensorflow.com/
+Author: Google Inc.
+Author-email: opensource@google.com
+License: Apache 2.0
+Location: /usr/lib/python2.7/site-packages
+Requires: six, numpy
+```

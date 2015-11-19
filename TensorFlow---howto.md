@@ -93,3 +93,18 @@ Hello, TensorFlow!
 >>> print sess.run(a+b)
 42
 ```
+ * Docker Start/Stop
+```sh
+$ sudo docker ps -aq
+66e9e2c0d5c1
+# don't run sudo docker rm 66e9; # this command permanently removes the instance 66e9
+# don't need to run $ sudo docker run -d -p 10022:22 --name tensorflow -t wooh/python:centos7
+$ sudo docker stop 66e9
+$ sudo systemctl enable docker.service
+$ sudo systemctl stop docker.service
+$ sudo systemctl start docker.service
+$ sudo docker ps -aq
+66e9e2c0d5c1
+$ sudo docker start 66e9
+$ ssh kimduho@localhost -p 10022
+```

@@ -102,6 +102,12 @@ $ sudo docker ps -aq
 $ sudo docker stop 66e9
 $ sudo systemctl enable docker.service
 $ sudo systemctl stop docker.service
+$ sudo getenforce
+Enforcing
+$ sudo setenforce Permissive
+$ sudo vi /etc/sysctl.conf
+net.ipv4.ip_forward=1
+$ sudo reboot
 $ sudo systemctl start docker.service
 $ sudo docker ps -aq
 66e9e2c0d5c1
